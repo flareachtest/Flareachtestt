@@ -1,0 +1,747 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLAREACH | Creative Digital Agency</title>
+<meta name="description" content="FLAREACH is a growing creative digital agency offering social media management, video editing, graphic design, content creation, digital marketing and branding.">
+<meta name="theme-color" content="#F6F2EA">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #F6F2EA;
+  --bg-alt: #ECE6DA;
+  --ink: #1A1A1A;
+  --muted: #55524C;
+  --line: #CFC8BA;
+  --accent: #B8470F;
+  --accent-bright: #E8672A;
+  --max: 1180px;
+  --gut: clamp(20px,5vw,48px);
+  --font: "DM Sans",sans-serif;
+}
+
+*,*::before,*::after {box-sizing:border-box}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:110px;
+}
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font);
+  font-size:1.0625rem;
+  line-height:1.6;
+}
+
+a {color:inherit}
+img,video {max-width:100%;display:block}
+h1,h2,h3 {line-height:1.05;letter-spacing:-.02em;margin:0}
+p {margin:0}
+
+.wrap {
+  max-width:var(--max);
+  margin:0 auto;
+  padding:0 var(--gut);
+}
+
+/* HEADER */
+.site-header {
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+}
+
+.bar {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  padding-top:12px;
+}
+
+.logo {
+  font-weight:700;
+  letter-spacing:.14em;
+  text-decoration:none;
+  font-size:1.05rem;
+}
+
+.logo span {color:var(--accent)}
+
+.nav {
+  display:flex;
+  align-items:center;
+  gap:22px;
+  width:100%;
+  overflow-x:auto;
+  white-space:nowrap;
+  padding:10px 0 12px;
+}
+
+.nav a {
+  text-decoration:none;
+  font-weight:500;
+  font-size:.92rem;
+}
+
+.nav a.btn {
+  padding:8px 16px;
+  margin-left:auto;
+}
+
+@media(min-width:760px) {
+  .bar {flex-wrap:nowrap;height:68px;padding:0}
+  .nav {width:auto;overflow:visible;padding:0;gap:30px}
+  .nav a {font-size:.95rem}
+  .nav a.btn {margin-left:0;padding:10px 20px}
+}
+
+/* BUTTONS */
+.btn {
+  display:inline-block;
+  background:var(--accent);
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  padding:15px 28px;
+  border:2px solid var(--accent);
+  font-family:inherit;
+  font-size:1rem;
+  cursor:pointer;
+  transition:background .2s,color .2s;
+}
+
+.btn:hover {
+  background:var(--ink);
+  border-color:var(--ink);
+}
+
+.btn.ghost {
+  background:transparent;
+  color:var(--ink);
+  border-color:var(--ink);
+}
+
+.btn.ghost:hover {
+  background:var(--ink);
+  color:var(--bg);
+}
+
+/* SECTIONS */
+section {padding:clamp(64px,10vw,120px) 0}
+
+.eyebrow {
+  font-size:.8rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:18px;
+}
+
+h2 {
+  font-size:clamp(2rem,5vw,3.4rem);
+  max-width:16ch;
+}
+
+/* HERO */
+.hero {
+  padding-top:clamp(48px,9vw,110px);
+  padding-bottom:0;
+}
+
+.hero h1 {
+  font-size:clamp(2.9rem,11vw,7.2rem);
+  font-weight:700;
+  letter-spacing:-.035em;
+  line-height:.95;
+}
+
+.hero h1 em {
+  font-style:normal;
+  color:var(--accent);
+}
+
+.hero-grid {
+  display:grid;
+  gap:32px;
+  margin-top:40px;
+  align-items:end;
+}
+
+.hero p.lead {
+  font-size:clamp(1.1rem,2.2vw,1.3rem);
+  max-width:34em;
+  color:var(--muted);
+}
+
+.hero .actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.strip {
+  margin-top:clamp(56px,9vw,100px);
+  border-top:1px solid var(--ink);
+  border-bottom:1px solid var(--ink);
+  padding:16px 0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 28px;
+  font-weight:500;
+  font-size:.95rem;
+}
+
+.strip b {
+  margin-left:auto;
+  color:var(--accent);
+}
+
+@media(min-width:860px) {
+  .hero-grid {grid-template-columns:1.4fr 1fr}
+  .hero .actions {justify-content:flex-end}
+}
+
+/* ABOUT */
+.about-grid {
+  display:grid;
+  gap:32px;
+}
+
+.about-grid p {
+  color:var(--muted);
+  max-width:36em;
+}
+
+.about-grid p+p {margin-top:16px}
+
+@media(min-width:860px) {
+  .about-grid {
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+  }
+}
+
+/* SERVICES */
+.services {background:var(--bg-alt)}
+
+.svc-list {
+  list-style:none;
+  margin:48px 0 0;
+  padding:0;
+  border-top:1px solid var(--ink);
+}
+
+.svc {
+  display:grid;
+  gap:6px 24px;
+  padding:26px 0;
+  border-bottom:1px solid var(--line);
+  grid-template-columns:48px 1fr;
+  transition:padding-left .25s;
+}
+
+.svc .n {
+  font-weight:700;
+  color:var(--accent);
+  padding-top:4px;
+}
+
+.svc h3 {
+  font-size:clamp(1.3rem,3vw,1.8rem);
+}
+
+.svc p {
+  grid-column:2;
+  color:var(--muted);
+  max-width:34em;
+}
+
+@media(min-width:860px) {
+  .svc {
+    grid-template-columns:72px 1fr 1.1fr;
+    align-items:baseline;
+    padding:32px 0;
+  }
+  .svc p {grid-column:3}
+  .svc:hover {padding-left:12px}
+}
+
+/* WHY US */
+.why {
+  background:var(--ink);
+  color:var(--bg);
+}
+
+.why .eyebrow {color:var(--accent-bright)}
+
+.why-grid {
+  display:grid;
+  gap:40px;
+}
+
+.why ul {
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+
+.why li {
+  padding:20px 0;
+  border-bottom:1px solid #4a4741;
+  display:flex;
+  gap:18px;
+  font-size:1.15rem;
+}
+
+.why li:first-child {border-top:1px solid #4a4741}
+
+.why li::before {
+  content:"";
+  flex:none;
+  width:10px;
+  height:10px;
+  background:var(--accent-bright);
+  margin-top:.6em;
+}
+
+.why li small {
+  display:block;
+  color:#cfc8ba;
+  font-size:.95rem;
+  margin-top:4px;
+}
+
+@media(min-width:860px) {
+  .why-grid {
+    grid-template-columns:1fr 1.2fr;
+    gap:80px;
+  }
+}
+
+/* CONTACT */
+.contact-grid {
+  display:grid;
+  gap:48px;
+}
+
+.contact-links {
+  display:grid;
+  gap:12px;
+  margin-top:28px;
+  max-width:420px;
+}
+
+.contact-links a.line {
+  display:flex;
+  justify-content:space-between;
+  padding:16px 0;
+  border-bottom:1px solid var(--line);
+  text-decoration:none;
+  font-weight:500;
+}
+
+.contact-links a.line:hover {color:var(--accent)}
+
+.contact-links a.line span {
+  color:var(--muted);
+  font-weight:400;
+}
+
+form {display:grid;gap:18px}
+
+label {
+  display:grid;
+  gap:6px;
+  font-weight:500;
+  font-size:.95rem;
+}
+
+input,select,textarea {
+  font:inherit;
+  font-size:1rem;
+  padding:13px 14px;
+  border:1.5px solid var(--ink);
+  background:#fff;
+  color:var(--ink);
+  border-radius:0;
+  width:100%;
+}
+
+textarea {min-height:130px;resize:vertical}
+
+.note {
+  font-size:.88rem;
+  color:var(--muted);
+}
+
+#formMsg {font-weight:500}
+
+@media(min-width:860px) {
+  .contact-grid {
+    grid-template-columns:1fr 1.1fr;
+    gap:90px;
+  }
+}
+
+/* FOOTER */
+footer {
+  border-top:1px solid var(--line);
+  padding:32px 0;
+  font-size:.92rem;
+  color:var(--muted);
+}
+
+footer .wrap {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:8px 24px;
+}
+
+footer b {
+  color:var(--ink);
+  letter-spacing:.14em;
+}
+
+/* ANIMATION */
+.js .reveal {
+  opacity:0;
+  transform:translateY(16px);
+  transition:opacity .6s ease,transform .6s ease;
+}
+
+.js .reveal.in {
+  opacity:1;
+  transform:none;
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  .js .reveal {opacity:1;transform:none;transition:none}
+  * {transition:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#home">FLA<span>R</span>EACH</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why us</a>
+      <a class="btn" href="#contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="wrap">
+    <p class="eyebrow">Creative digital agency</p>
+    <h1>Creative ideas.<br><em>Meaningful</em> growth.</h1>
+
+    <div class="hero-grid">
+      <p class="lead">
+        We help businesses build their digital presence through creative content, social media management and digital solutions.
+      </p>
+
+      <div class="actions">
+        <a class="btn" href="#contact">Contact Us</a>
+        <a class="btn ghost" href="#services">Our services</a>
+      </div>
+    </div>
+
+    <div class="strip">
+      <span>Social media</span>
+      <span>Video</span>
+      <span>Design</span>
+      <span>Content</span>
+      <span>Marketing</span>
+      <span>Branding</span>
+      <b>Creativity Without Compromise.</b>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <p class="eyebrow">About FLAREACH</p>
+      <h2>A growing agency, built by makers.</h2>
+    </div>
+
+    <div class="reveal">
+      <p>
+        FLAREACH is a growing creative agency with a dedicated team of editors, designers and digital creatives. We are not a huge corporation, and that is part of the point: you work directly with people who care about the details.
+      </p>
+      <p>
+        We take the time to understand your brand, then create content and digital solutions that fit it, so what you publish feels thoughtful, consistent and genuinely yours.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="eyebrow reveal">Our Services</p>
+    <h2 class="reveal">What we can do for your brand.</h2>
+
+    <ol class="svc-list">
+      <li class="svc reveal">
+        <span class="n">01</span>
+        <h3>Social Media Management</h3>
+        <p>Planning, posting and managing your channels so your brand shows up regularly and looks consistent.</p>
+      </li>
+
+      <li class="svc reveal">
+        <span class="n">02</span>
+        <h3>Video Editing</h3>
+        <p>Reels, promos and longer videos edited with care, including music-free and Nasheed options.</p>
+      </li>
+
+      <li class="svc reveal">
+        <span class="n">03</span>
+        <h3>Graphic Design</h3>
+        <p>Posts, banners, flyers and visuals that are clear, tidy and true to your brand.</p>
+      </li>
+
+      <li class="svc reveal">
+        <span class="n">04</span>
+        <h3>Content Creation</h3>
+        <p>Ideas, captions and ready-to-publish content that gives people a reason to follow along.</p>
+      </li>
+
+      <li class="svc reveal">
+        <span class="n">05</span>
+        <h3>Digital Marketing</h3>
+        <p>Simple, practical marketing support to help the right people find your business online.</p>
+      </li>
+
+      <li class="svc reveal">
+        <span class="n">06</span>
+        <h3>Branding and Creative Solutions</h3>
+        <p>Looks, voice and creative direction that give your business a clear identity.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap why-grid">
+    <div class="reveal">
+      <p class="eyebrow">Why FLAREACH?</p>
+      <h2>Small team. Careful work.</h2>
+    </div>
+
+    <ul>
+      <li class="reveal">
+        <div>Creative and thoughtful work
+          <small>Every piece starts with an idea, not a template.</small>
+        </div>
+      </li>
+
+      <li class="reveal">
+        <div>A dedicated creative team
+          <small>Editors, designers and creatives working on your project.</small>
+        </div>
+      </li>
+
+      <li class="reveal">
+        <div>Consistent content
+          <small>A steady, recognisable look across everything you post.</small>
+        </div>
+      </li>
+
+      <li class="reveal">
+        <div>Solutions based on each brand's needs
+          <small>We shape the work around you, not the other way round.</small>
+        </div>
+      </li>
+
+      <li class="reveal">
+        <div>Music-free editing options
+          <small>Including Nasheed or no background music at all.</small>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's talk about your project.</h2>
+
+      <div class="contact-links">
+        <a class="btn" data-wa href="#" target="_blank" rel="noopener">
+          Chat on WhatsApp
+        </a>
+
+        <a class="line" data-ig href="#" target="_blank" rel="noopener">
+          Instagram <span>@flareach</span>
+        </a>
+
+        <a class="line" data-mail href="#">
+          Email <span data-mail-text>your email</span>
+        </a>
+      </div>
+    </div>
+
+    <form id="enquiry" class="reveal">
+      <label>
+        Your name
+        <input name="name" autocomplete="name" required>
+      </label>
+
+      <label>
+        Email or phone
+        <input name="contact" autocomplete="email" required>
+      </label>
+
+      <label>
+        What do you need?
+        <select name="service">
+          <option>Social Media Management</option>
+          <option>Video Editing</option>
+          <option>Graphic Design</option>
+          <option>Content Creation</option>
+          <option>Digital Marketing</option>
+          <option>Branding and Creative Solutions</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+
+      <label>
+        Tell us a little about it
+        <textarea name="message" required></textarea>
+      </label>
+
+      <button class="btn" type="submit">Send enquiry</button>
+
+      <p class="note">This opens your email app with the message ready to send.</p>
+      <p id="formMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>FLAREACH</b> &nbsp;Creativity Without Compromise.</span>
+    <span>&copy; <span id="yr">2026</span> FLAREACH</span>
+  </div>
+</footer>
+
+<script>
+/* CHANGE THESE DETAILS BEFORE PUBLISHING */
+
+var CONFIG = {
+  whatsapp: "917985018796",
+  email: "flareachofficial@gmail.com",
+  instagram: "https://www.instagram.com/flareach/"
+};
+
+/* CONTACT LINKS */
+
+document.documentElement.classList.add("js");
+
+document.getElementById("yr").textContent =
+  new Date().getFullYear();
+
+var waText = encodeURIComponent(
+  "Hi FLAREACH, I'd like to talk about a project."
+);
+
+document.querySelectorAll("[data-wa]").forEach(function(a) {
+  a.href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + waText;
+});
+
+document.querySelectorAll("[data-ig]").forEach(function(a) {
+  a.href = CONFIG.instagram;
+});
+
+document.querySelectorAll("[data-mail]").forEach(function(a) {
+  a.href = "mailto:" + CONFIG.email;
+});
+
+document.querySelectorAll("[data-mail-text]").forEach(function(s) {
+  s.textContent = CONFIG.email;
+});
+
+/* SCROLL ANIMATION */
+
+var items = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+  var io = new IntersectionObserver(function(entries) {
+    entries.forEach(function(en) {
+      if (en.isIntersecting) {
+        en.target.classList.add("in");
+        io.unobserve(en.target);
+      }
+    });
+  }, { threshold: .12 });
+
+  items.forEach(function(el) {
+    io.observe(el);
+  });
+} else {
+  items.forEach(function(el) {
+    el.classList.add("in");
+  });
+}
+
+/* ENQUIRY FORM */
+
+document.getElementById("enquiry").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  var f = e.target;
+  var msg = document.getElementById("formMsg");
+
+  if (!f.name.value.trim() ||
+      !f.contact.value.trim() ||
+      !f.message.value.trim()) {
+    msg.textContent = "Please fill in your name, contact details and a short message.";
+    return;
+  }
+
+  var subject = encodeURIComponent("Enquiry: " + f.service.value);
+
+  var body = encodeURIComponent(
+    "Name: " + f.name.value +
+    "\nContact: " + f.contact.value +
+    "\nService: " + f.service.value +
+    "\n\n" + f.message.value
+  );
+
+  msg.textContent = "Opening your email app…";
+
+  window.location.href =
+    "mailto:" + CONFIG.email +
+    "?subject=" + subject +
+    "&body=" + body;
+});
+</script>
+
+</body>
+</html>
